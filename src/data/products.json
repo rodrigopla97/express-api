@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Pro 15",
+    "categoria": "electronica",
+    "precio": 1299.99,
+    "stock": 25,
+    "descripcion": "Laptop de alto rendimiento con pantalla 4K",
+    "disponible": true
+  },
+  {
+    "id": 2,
+    "nombre": "Auriculares Bluetooth",
+    "categoria": "electronica",
+    "precio": 89.99,
+    "stock": 100,
+    "descripcion": "Auriculares inalámbricos con cancelación de ruido",
+    "disponible": true
+  },
+  {
+    "id": 3,
+    "nombre": "Silla Ergonómica",
+    "categoria": "muebles",
+    "precio": 349.00,
+    "stock": 12,
+    "descripcion": "Silla de oficina con soporte lumbar ajustable",
+    "disponible": true
+  },
+  {
+    "id": 4,
+    "nombre": "Teclado Mecánico",
+    "categoria": "electronica",
+    "precio": 129.99,
+    "stock": 0,
+    "descripcion": "Teclado gaming con switches Cherry MX Red",
+    "disponible": false
+  },
+  {
+    "id": 5,
+    "nombre": "Monitor 27 pulgadas",
+    "categoria": "electronica",
+    "precio": 499.99,
+    "stock": 8,
+    "descripcion": "Monitor IPS con resolución 2K y 144Hz",
+    "disponible": true
+  },
+  {
+    "id": 6,
+    "nombre": "Escritorio Moderno",
+    "categoria": "muebles",
+    "precio": 220.00,
+    "stock": 5,
+    "descripcion": "Escritorio minimalista de madera con cajones",
+    "disponible": true
+  }
+]
